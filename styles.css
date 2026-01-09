@@ -16,6 +16,10 @@
     color: #ffffff;
 }
 
+h1 {
+    color: rgb(165, 52, 156);
+}
+
 body {
     width: 100%;
     height: 100vh;
@@ -26,6 +30,7 @@ body {
 }
 
 .container {
+    position: relative;
     width: 500px;
     height: 500px;
     border: 1px solid #ffffff;
@@ -44,6 +49,26 @@ body {
     align-items: center;
     justify-content: space-between;
     font-size: 85px;
+}
+
+.player-choices {
+    position: absolute;
+    top: 46%;
+    width: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: rgb(165, 52, 156);
+}
+
+.user-fist {
+    font-size: 25px;
+    display: none;
+}
+
+.cpu-fist {
+    font-size: 25px;
+    display: none;
 }
 
 .user {
@@ -104,32 +129,38 @@ span {
 
 .user-on-click {
     animation-name: user-side;
-    animation-duration: 2s;
+    animation-duration: 0.5s;
     animation-timing-function: linear;
     animation-iteration-count: 3;
 }
 
 .cpu-on-click {
     animation-name: cpu-side;
-    animation-duration: 2s;
+    animation-duration: 0.5s;
     animation-timing-function: linear;
     animation-iteration-count: 3;
 }
 
 @keyframes user-side {
     0% {
-        transform: rotateZ(0deg);
+        transform: rotateZ(90deg);
+    }
+    50% {
+        transform: rotateZ(135deg);
     }
     100% {
-        transform: rotateZ(-45deg);
+        transform: rotateZ(90deg);
     }
 }
 
 @keyframes cpu-side {
     0% {
-        transform: rotateZ(0deg);
+        transform: rotateY(180deg) rotateZ(90deg);
+    }
+    50% {
+        transform: rotateY(180deg) rotateZ(135deg);
     }
     100% {
-        transform: rotateZ(45deg);
+        transform: rotateY(180deg) rotateZ(90deg);
     }
 }
