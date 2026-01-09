@@ -1,0 +1,135 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700&display=swap');
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+}
+
+::selection {
+    background-color: rgb(165, 52, 156);
+    color: #ffffff;
+}
+
+body {
+    width: 100%;
+    height: 100vh;
+    background-color: rgb(243, 246, 248);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 500px;
+    height: 500px;
+    border: 1px solid #ffffff;
+    border-radius: 8px;
+    background-color: #ffffff;
+    box-shadow: 1px 1px 8px rgba(58, 57, 57, 0.575);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.clash {
+    width: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 85px;
+}
+
+.user {
+    transform: rotateZ(90deg);
+    cursor: pointer;
+    color: rgb(165, 52, 156);
+}
+
+.cpu {
+    transform: rotateY(180deg) rotateZ(90deg);
+    cursor: pointer;
+    color: rgb(165, 52, 156);
+}
+
+.status {
+    font-size: 25px;
+    color: rgb(165, 52, 156);
+}
+
+.options {
+    width: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 50px;
+}
+
+.rock, .paper, .scissors {
+    cursor: pointer;
+    color: rgba(165, 52, 156, 0.466);
+    display: flex;
+    flex-direction: column;
+}
+
+
+
+.fa-hand-scissors {
+    transform: rotateZ(90deg) rotateX(180deg) translatex(-5px);
+    padding-left: 9px;
+}
+
+.rock:hover, .paper:hover, .scissors:hover {
+    color: rgb(165, 52, 156);
+}
+
+span {
+    display: block;
+    font-size: 18px;
+}
+
+.scissors-text {
+    margin-top: -5px;
+}
+
+.paper {
+    margin-left: 20px;
+}
+
+.user-on-click {
+    animation-name: user-side;
+    animation-duration: 2s;
+    animation-timing-function: linear;
+    animation-iteration-count: 3;
+}
+
+.cpu-on-click {
+    animation-name: cpu-side;
+    animation-duration: 2s;
+    animation-timing-function: linear;
+    animation-iteration-count: 3;
+}
+
+@keyframes user-side {
+    0% {
+        transform: rotateZ(0deg);
+    }
+    100% {
+        transform: rotateZ(-45deg);
+    }
+}
+
+@keyframes cpu-side {
+    0% {
+        transform: rotateZ(0deg);
+    }
+    100% {
+        transform: rotateZ(45deg);
+    }
+}
